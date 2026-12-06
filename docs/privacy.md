@@ -12,6 +12,6 @@ Receipts are stored privately in Vercel Blob in Frankfurt and are scheduled for 
 
 The packaged Mac app checks Electron’s update service at startup and every six hours. The request includes the app version and CPU architecture. You can turn off automatic checks under **Settings → App updates** and still check manually.
 
-POMUNO 0.6.0 and earlier point to the retired download address. To update these versions, download the signed ZIP from the [release page](https://github.com/martinrajdl/pomuno-downloads/releases/latest).
+Pomuno 0.6.0 and earlier point to the retired download address. To update these versions, download the signed ZIP from the [release page](https://github.com/martinrajdl/pomuno-downloads/releases/latest).
 
 On a supported release, choosing **Download update** retrieves a signed archive from GitHub. Electron and GitHub receive the network information needed to serve those requests. GitHub also counts downloads of each release file.
